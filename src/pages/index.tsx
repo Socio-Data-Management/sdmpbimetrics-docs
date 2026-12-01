@@ -27,6 +27,9 @@ function HomepageHeader() {
           <Link className="button button--secondary button--lg" to="/docs/wordcloud/introduction/overview">
             WordCloud Docs
           </Link>
+          <Link className="button button--secondary button--lg" to="/docs/verbex/introduction/overview">
+            Verbex Docs
+          </Link>
         </div>
         <div className={styles.heroImage}>
           <img src={useBaseUrl("/img/hero-screenshot.png")} alt="SDM Metrics" />
@@ -49,7 +52,7 @@ function FeatureCard({title, description, link, icon}: {title: string, descripti
 export default function Home(): ReactNode {
   const {siteConfig} = useDocusaurusContext();
   return (
-    <Layout title={siteConfig.title} description="Documentation for Socio-DM's custom Power BI visuals — MetricTile, Funnel and WordCloud">
+    <Layout title={siteConfig.title} description="Documentation for Socio-DM's custom Power BI visuals — MetricTile, Funnel, WordCloud and Verbex">
       <HomepageHeader />
       <main>
         <div className="container" style={{padding: '3rem 0'}}>
@@ -71,6 +74,12 @@ export default function Home(): ReactNode {
               description="A word cloud that tests which words are significantly over- or under-represented, with shape and image masks, live search and cross-filtering."
               link="/docs/wordcloud/introduction/overview"
               icon="&#x1F4AC;"
+            />
+            <FeatureCard
+              title="Verbex"
+              description="A verbatim explorer: multi-line table of open-ended answers with a theme picker, zebra rows and a regex search that marks the keywords."
+              link="/docs/verbex/introduction/overview"
+              icon="&#x1F50D;"
             />
           </div>
         </div>

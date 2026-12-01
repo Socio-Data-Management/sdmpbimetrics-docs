@@ -21,7 +21,7 @@ The **SDM MetricTile** is a custom Power BI visual that displays a single numeri
 | **Effects** | Drop shadow (directional, with size/transparency), glow, edge softening |
 | **Drag positioning** | Value, label and logo can be dragged anywhere in edit mode |
 | **Data-driven color** | Override the shape color from a measure returning a hex code |
-| **Data-driven logo** | Embed a base64 image in the tile from a measure |
+| **Data-driven logo** | Embed a base64 image in the tile from a measure — or several, laid out on a grid with optional separators (see [Logo](../03-formatting/logo.md#several-logos)) |
 | **Conditional formatting** | Most properties (colors, transparency, font sizes, rotation, corner radius) support fx rules |
 | **Prefix label** | Optional text prefix in front of the value (currency, units…) |
 | **Category label** | Optional descriptive label below or beside the value |

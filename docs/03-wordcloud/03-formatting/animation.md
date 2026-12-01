@@ -3,9 +3,17 @@ sidebar_position: 8
 title: Animation
 ---
 
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
 # Animation
 
 The **Animation** card plays a short **entrance animation** when the cloud appears or when its data changes.
+
+<video autoPlay loop muted playsInline style={{ maxWidth: "100%", border: "1px solid #ccc", borderRadius: "4px" }}>
+  <source src={useBaseUrl("/videos/03-wordcloud-animations.webm")} type="video/webm" />
+</video>
+
+_The three animation types, played as the page opens: Fade, Grow (default) and Cascade — 2.5 s each here._
 
 ![Animation panel — type and duration](../../images/03-wordcloud-animation-panel.png)
 

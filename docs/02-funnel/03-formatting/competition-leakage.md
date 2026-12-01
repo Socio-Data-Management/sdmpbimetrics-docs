@@ -17,10 +17,10 @@ The **Competition Leakage** card styles the arrow and text used to display the [
 |----------|-------------|---------|
 | **Show arrow** | Master switch for the connecting arrow mark | On |
 | **Arrow shape** | Curved Arrow, Asym. Curved Arrow, or Curved Ribbon | Curved Arrow |
-| **Arrow color** | Arrow fill/stroke color | #999999 |
+| **Arrow color** | Arrow fill/stroke color. Supports conditional formatting (fx) | #999999 |
 | **Arrow transparency %** | Arrow opacity (0 = fully opaque) | 0 |
 | **Text font** | Font family/size/bold/italic for the comparison percentage and name | Segoe UI, 10px, Bold |
-| **Text color** | Color of the comparison percentage/name text | #333333 |
+| **Text color** | Color of the comparison percentage/name text. Supports conditional formatting (fx) | #333333 |
 
 ## Layout
 

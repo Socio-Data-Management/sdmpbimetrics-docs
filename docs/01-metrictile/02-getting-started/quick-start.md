@@ -36,7 +36,7 @@ Open the **Format pane** and try these:
 In **edit mode** (when the visual is selected on the report canvas):
 
 - **Hover** the tile and a small **rotation handle** appears at the top — drag it to rotate
-- **Click and drag** the value, the label or the logo to move them anywhere inside the tile
+- **Click and drag** the value, the label or the logo to move them anywhere inside the tile (with [several logos](../formatting/logo#several-logos), the logo group is placed by the visual and cannot be dragged — use the Logo card X/Y)
 - The first drag automatically switches the **Layout** card from *Auto* to *Custom* mode and persists the position
 
 To go back to automatic centering, set **Layout → Mode → Custom positioning** off.
