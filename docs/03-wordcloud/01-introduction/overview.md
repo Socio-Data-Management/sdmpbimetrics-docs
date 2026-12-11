@@ -21,7 +21,7 @@ The **SDM WordCloud** is a custom Power BI visual that turns a text column into 
 | **Size scale** | Linear, square-root or logarithmic, with adjustable min and max font size and spacing |
 | **Rotation** | Horizontal only, horizontal + vertical, or free angles; Archimedean or rectangular spiral |
 | **Never freezes** | A configurable time budget: placement stops and draws what fits on a very large cloud |
-| **Cleaning** | Case normalization, merging of duplicates by sum / count / average, stop words, minimum length — see [Words](../03-formatting/words.md) and [Filtering](../03-formatting/filtering.md) |
+| **Cleaning** | Case normalization, merging of duplicates by sum / count / average, stop words, minimum length, and a **word format** template that adds any field to the displayed text (e.g. `Qualité (18%)`) — see [Words](../03-formatting/words.md) and [Filtering](../03-formatting/filtering.md) |
 | **Limits** | Maximum number of words and minimum value |
 | **Live search** | An optional search box (regular expressions) with three behaviors the viewer can switch: highlight, select (cross-filter the page) or filter the cloud |
 | **Colors** | Single color, categorical palette, gradient by value, or a **Series Color** measure driving each word |
@@ -39,7 +39,7 @@ Every word is a data point of the **Words** column.
 | **Click a word** | Selects it and cross-filters the other visuals on the page. Unselected words dim to the [Selection](../03-formatting/selection.md) opacity |
 | **Ctrl / ⌘ + click** | Adds the word to the selection |
 | **Click elsewhere** | Clears the selection |
-| **Hover a word** | Tooltip with the word, its value, its base, the comparison and its base when bound, then any measure of the [Tooltips](../02-getting-started/data-roles.md#tooltips) role |
+| **Hover a word** | Tooltip with the word, its value, its base, the comparison and its base when bound, then any measure of the [Tooltips](../02-getting-started/data-roles.md#tooltips) role — every value shown with its Power BI format (`18%`, not `0.18`) |
 | **Right-click a word** | Standard Power BI context menu |
 
 Selections and the context menu respect the report's *Edit interactions* settings.

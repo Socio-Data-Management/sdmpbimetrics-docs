@@ -19,7 +19,7 @@ The sort is **saved with the report**. Choosing *Clear sort* goes back to the or
 | **Size** *(fx)* | Header font size | 12 |
 | **Font color** *(fx)* | Header text color | #252423 |
 | **Background** *(fx)* | Header background | #F3F2F1 |
-| **Sort Verbatim / ID from the header** | Clicking the Verbatim title offers *A → Z*, *Z → A*, *Shortest first* and *Longest first*. Clicking the Respondent ID title sorts by ID | On |
+| **Sort Verbatim / ID from the header** | Clicking a Verbatim title offers *A → Z*, *Z → A*, *Shortest first* and *Longest first* (for each field when [several Verbatim fields](./verbatims.md#fields) are stacked). Clicking the Respondent ID title sorts by ID | On |
 
 ## Rows
 

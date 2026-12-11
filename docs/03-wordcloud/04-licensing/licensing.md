@@ -40,6 +40,11 @@ You can also buy directly from Socio-DM, especially for volume licensing, or rec
 
 A volume or site license comes with a Theme (.json) file. Applying it to a report unlocks the Pro features on all the purchased visuals, without entering individual keys.
 
+### From a dataset, for every report built on it (fx)
+The **License Key** field accepts **fx**: bind it to a measure that returns the key (for example `License Key = "eyJ…"` in a shared dataset). When the key is renewed, change that single value and every visual bound to it picks the new key up at the next refresh. The key is still validated locally, inside the visual.
+
+The measure is evaluated with the visual's data: a visual whose filters return no rows draws nothing, and shows no watermark either.
+
 The license is validated automatically. The watermark disappears once a valid Pro license is detected.
 
 ## License Information

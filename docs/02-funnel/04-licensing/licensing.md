@@ -44,6 +44,11 @@ If you have a volume license covering multiple visuals, you will receive a Theme
 If your organization has purchased a site license, you can distribute the Theme file containing the license to all report writers in your organization. Applying this Theme to any report will automatically unlock the Pro features on
 all purchased visuals without the need to enter individual license keys.
 
+### From a dataset, for every report built on it (fx)
+The **License Key** field accepts **fx**: bind it to a measure that returns the key (for example `License Key = "eyJ…"` in a shared dataset). When the key is renewed, change that single value and every visual bound to it picks the new key up at the next refresh. The key is still validated locally, inside the visual.
+
+The measure is evaluated with the visual's data: a visual whose filters return no rows draws nothing, and shows no watermark either.
+
 The license is validated automatically. The watermark disappears once a valid Pro license is detected.
 
 ## License Information

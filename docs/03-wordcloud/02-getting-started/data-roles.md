@@ -40,4 +40,6 @@ When several rules could color a word, the first that applies wins:
 
 ## Tooltips
 
-Hovering a word shows its text, its Value, its Base, Comparison and Comparison Base when bound, followed by every measure placed in **Tooltips**. Report-page tooltips are supported.
+Hovering a word shows its text, its Value, its Base, Comparison and Comparison Base when bound, followed by every measure placed in **Tooltips**. Every value is shown with its field's Power BI format (e.g. a percentage measure shows `18%`, not `0.18`). Report-page tooltips are supported.
+
+Any field — including a Tooltips measure — can also be inserted into the displayed word with [Word format](../03-formatting/words.md#word-format).

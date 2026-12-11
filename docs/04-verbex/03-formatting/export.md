@@ -19,7 +19,7 @@ The file exports **the verbatims currently listed**: the picker and header filte
 | Column | When |
 |--------|------|
 | Respondent ID | When the role is bound. Written as a number when the field is numeric |
-| Verbatim | Always. Keywords of the current search are in **bold** |
+| One column per Verbatim field | For each field shown. Keywords of the current search are in **bold** |
 | One column per Classification field | When bound. A single numeric or date value is written as a real Excel number or date, with the field format when Excel understands it. Several values are written as text, separated by `; ` |
 | Occurrences | When the measure is bound and there is no Respondent ID |
 

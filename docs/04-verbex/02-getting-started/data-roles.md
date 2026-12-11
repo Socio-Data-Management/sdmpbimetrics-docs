@@ -8,7 +8,7 @@ slug: /verbex/getting-started/data-roles
 
 | Data Role | Type | Description |
 |-----------|------|-------------|
-| **Verbatims** | Grouping | Text column — one row per verbatim (open-ended answer, comment, review…) |
+| **Verbatims** | Grouping | Text column — one row per verbatim (open-ended answer, comment, review…). Several fields can be bound, for example one per language: they are shown [side by side or stacked](../03-formatting/verbatims.md#fields) |
 | **Respondent ID** | Grouping | Optional unique key (respondent, ticket, review ID…). Keeps identical verbatims on separate rows |
 | **Classification** | Grouping | Optional fields describing each verbatim (theme, rating, sentiment…). Several fields can be bound. Each is shown as a column and/or a picker, and can be sorted and filtered |
 | **Occurrences** | Measure | Optional count. Shows **×N** next to a verbatim that Power BI merged, when no Respondent ID is bound |

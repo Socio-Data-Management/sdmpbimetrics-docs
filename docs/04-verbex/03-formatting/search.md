@@ -47,7 +47,7 @@ A fifth button, **?**, opens a help window that explains the icons and gives a f
 
 ## Regular expressions
 
-The typed text is a **regular expression**, matched anywhere in the verbatim, ignoring case.
+The typed text is a **regular expression**, matched anywhere in the verbatim, ignoring case. With [several Verbatim fields](./verbatims.md#fields), a verbatim matches when one of its fields shown matches.
 
 | Pattern | Matches |
 |---------|---------|
